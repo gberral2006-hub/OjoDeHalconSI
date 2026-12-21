@@ -1,0 +1,810 @@
+{
+ "svm": {
+  "cromosoma": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "params": {
+   "C": 246.6930206411746,
+   "gamma": 0.02955209235202888
+  },
+  "mascara": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false
+  ],
+  "aptitud": 0.7504156512770452,
+  "historia": [
+   {
+    "generacion": 0,
+    "mejor": 0.6966984329612981,
+    "media": 0.5082622841871244,
+    "peor": 0.0020744016284129953,
+    "tiempo_s": 45.22787860000062
+   },
+   {
+    "generacion": 1,
+    "mejor": 0.7125015009601171,
+    "media": 0.6540106390803915,
+    "peor": 0.4958913620824986,
+    "tiempo_s": 75.24505959999988
+   },
+   {
+    "generacion": 2,
+    "mejor": 0.7125015009601171,
+    "media": 0.638383586532304,
+    "peor": 0.31022087582643865,
+    "tiempo_s": 108.61976400000094
+   },
+   {
+    "generacion": 3,
+    "mejor": 0.7234083500934183,
+    "media": 0.641741350311516,
+    "peor": 0.20066805577357955,
+    "tiempo_s": 132.98847879999994
+   },
+   {
+    "generacion": 4,
+    "mejor": 0.7329225481928408,
+    "media": 0.7169940942006784,
+    "peor": 0.700305011910456,
+    "tiempo_s": 148.69192289999955
+   },
+   {
+    "generacion": 5,
+    "mejor": 0.7329225481928408,
+    "media": 0.7139061591278535,
+    "peor": 0.6095299323637752,
+    "tiempo_s": 170.6329592000002
+   },
+   {
+    "generacion": 6,
+    "mejor": 0.739613598844077,
+    "media": 0.7251009901650836,
+    "peor": 0.7086306664627489,
+    "tiempo_s": 184.9968901000011
+   },
+   {
+    "generacion": 7,
+    "mejor": 0.7425880191212151,
+    "media": 0.7005154154347417,
+    "peor": 0.513999282232625,
+    "tiempo_s": 208.31444929999998
+   },
+   {
+    "generacion": 8,
+    "mejor": 0.7427358350244255,
+    "media": 0.7338658184525643,
+    "peor": 0.7179696873891004,
+    "tiempo_s": 222.20422529999996
+   },
+   {
+    "generacion": 9,
+    "mejor": 0.745297585356234,
+    "media": 0.7223831852661052,
+    "peor": 0.5052662540504331,
+    "tiempo_s": 243.49307380000027
+   },
+   {
+    "generacion": 10,
+    "mejor": 0.745297585356234,
+    "media": 0.7287711597648159,
+    "peor": 0.6590367049006699,
+    "tiempo_s": 259.9996822000012
+   },
+   {
+    "generacion": 11,
+    "mejor": 0.7504156512770452,
+    "media": 0.7387625734412623,
+    "peor": 0.7118695972542065,
+    "tiempo_s": 285.28837080000085
+   },
+   {
+    "generacion": 12,
+    "mejor": 0.7504156512770452,
+    "media": 0.7171385326461481,
+    "peor": 0.4583838860461073,
+    "tiempo_s": 303.6714800999998
+   }
+  ],
+  "evaluaciones": 142,
+  "tiempo_s": 303.6715425000002,
+  "metricas_validacion": {
+   "accuracy": 0.8104646113764655,
+   "f1_macro": 0.7660627438405218,
+   "por_clase": {
+    "legal": {
+     "precision": 0.9613947696139477,
+     "recall": 0.8066875653082549,
+     "f1": 0.8772727272727273,
+     "soporte": 3828
+    },
+    "fuera_de_juego": {
+     "precision": 0.7845303867403315,
+     "recall": 0.993006993006993,
+     "f1": 0.8765432098765432,
+     "soporte": 143
+    },
+    "no_evaluable": {
+     "precision": 0.41467436108821104,
+     "recall": 0.7921259842519685,
+     "f1": 0.5443722943722944,
+     "soporte": 635
+    }
+   },
+   "matriz_confusion": [
+    [
+     3088,
+     30,
+     710
+    ],
+    [
+     1,
+     142,
+     0
+    ],
+    [
+     123,
+     9,
+     503
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 26.335214937038646,
+   "tiempo_prediccion_ms": 0.492000000000032
+  },
+  "caracteristicas": [
+   "margen_ref",
+   "n_def_visibles",
+   "n_def_delante",
+   "cobertura_delante",
+   "conf_balon",
+   "calidad",
+   "px_por_metro"
+  ],
+  "antes": {
+   "accuracy": 0.7624837168910117,
+   "f1_macro": 0.7086013893516946,
+   "por_clase": {
+    "legal": {
+     "precision": 0.9585699966588707,
+     "recall": 0.7494775339602926,
+     "f1": 0.841225626740947,
+     "soporte": 3828
+    },
+    "fuera_de_juego": {
+     "precision": 0.6802030456852792,
+     "recall": 0.9370629370629371,
+     "f1": 0.788235294117647,
+     "soporte": 143
+    },
+    "no_evaluable": {
+     "precision": 0.3594632768361582,
+     "recall": 0.8015748031496063,
+     "f1": 0.49634324719648953,
+     "soporte": 635
+    }
+   },
+   "matriz_confusion": [
+    [
+     2869,
+     52,
+     907
+    ],
+    [
+     9,
+     134,
+     0
+    ],
+    [
+     115,
+     11,
+     509
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 30.742509769865396,
+   "tiempo_prediccion_ms": 0.4927844116367992,
+   "tiempo_entrenamiento_s": 3.407486699999936
+  }
+ },
+ "rf": {
+  "cromosoma": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "params": {
+   "n_estimators": 72,
+   "max_depth": 22,
+   "min_samples_leaf": 2,
+   "max_features": 0.7967741935483871
+  },
+  "mascara": [
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "aptitud": 0.8249981025461511,
+  "historia": [
+   {
+    "generacion": 0,
+    "mejor": 0.8028864210019179,
+    "media": 0.7469423532977111,
+    "peor": 0.6383838691078909,
+    "tiempo_s": 6.570008800001233
+   },
+   {
+    "generacion": 1,
+    "mejor": 0.8047820470455191,
+    "media": 0.7904692891490606,
+    "peor": 0.7221295588240292,
+    "tiempo_s": 11.566858800000773
+   },
+   {
+    "generacion": 2,
+    "mejor": 0.8080213060632452,
+    "media": 0.7940116678273099,
+    "peor": 0.6972633123058084,
+    "tiempo_s": 17.648175500000434
+   },
+   {
+    "generacion": 3,
+    "mejor": 0.8080213060632452,
+    "media": 0.7997052435833869,
+    "peor": 0.77323594978612,
+    "tiempo_s": 22.02304600000025
+   },
+   {
+    "generacion": 4,
+    "mejor": 0.8219119472844583,
+    "media": 0.8069417546054827,
+    "peor": 0.7959807877734352,
+    "tiempo_s": 27.800266300000658
+   },
+   {
+    "generacion": 5,
+    "mejor": 0.8219119472844583,
+    "media": 0.8059641325208211,
+    "peor": 0.7885720418103108,
+    "tiempo_s": 32.974914100001115
+   },
+   {
+    "generacion": 6,
+    "mejor": 0.8236159272167398,
+    "media": 0.8159893751720628,
+    "peor": 0.8074357853903505,
+    "tiempo_s": 39.25932869999997
+   },
+   {
+    "generacion": 7,
+    "mejor": 0.8236159272167398,
+    "media": 0.8179470952865644,
+    "peor": 0.8078699055526789,
+    "tiempo_s": 44.64885789999971
+   },
+   {
+    "generacion": 8,
+    "mejor": 0.8249981025461511,
+    "media": 0.8187791872402483,
+    "peor": 0.7932298940640521,
+    "tiempo_s": 48.99579740000081
+   },
+   {
+    "generacion": 9,
+    "mejor": 0.8249981025461511,
+    "media": 0.8003708237830571,
+    "peor": 0.6697054051148582,
+    "tiempo_s": 52.30400700000064
+   },
+   {
+    "generacion": 10,
+    "mejor": 0.8249981025461511,
+    "media": 0.7871251830564576,
+    "peor": 0.6046755218216319,
+    "tiempo_s": 54.47498489999998
+   },
+   {
+    "generacion": 11,
+    "mejor": 0.8249981025461511,
+    "media": 0.820290147047861,
+    "peor": 0.8040151350161452,
+    "tiempo_s": 57.81754780000119
+   },
+   {
+    "generacion": 12,
+    "mejor": 0.8249981025461511,
+    "media": 0.8199375154352703,
+    "peor": 0.7940248993175104,
+    "tiempo_s": 59.22626490000039
+   }
+  ],
+  "evaluaciones": 136,
+  "tiempo_s": 59.22633440000027,
+  "metricas_validacion": {
+   "accuracy": 0.8716891011723839,
+   "f1_macro": 0.8358415537672407,
+   "por_clase": {
+    "legal": {
+     "precision": 0.9490022172949002,
+     "recall": 0.8944618599791013,
+     "f1": 0.9209252286175363,
+     "soporte": 3828
+    },
+    "fuera_de_juego": {
+     "precision": 0.9726027397260274,
+     "recall": 0.993006993006993,
+     "f1": 0.9826989619377162,
+     "soporte": 143
+    },
+    "no_evaluable": {
+     "precision": 0.5269953051643192,
+     "recall": 0.7070866141732284,
+     "f1": 0.6039004707464694,
+     "soporte": 635
+    }
+   },
+   "matriz_confusion": [
+    [
+     3424,
+     2,
+     402
+    ],
+    [
+     0,
+     142,
+     1
+    ],
+    [
+     184,
+     2,
+     449
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 18.49761181068172,
+   "tiempo_prediccion_ms": 0.010091880156270976
+  },
+  "caracteristicas": [
+   "margen_ref",
+   "margen_balon",
+   "n_def_delante",
+   "cobertura_delante",
+   "conf_balon",
+   "solap_penultimo",
+   "nitidez",
+   "error_calibracion",
+   "incertidumbre_m"
+  ],
+  "antes": {
+   "accuracy": 0.8799392097264438,
+   "f1_macro": 0.8319776862071738,
+   "por_clase": {
+    "legal": {
+     "precision": 0.947095718571039,
+     "recall": 0.9072622779519331,
+     "f1": 0.9267511674449633,
+     "soporte": 3828
+    },
+    "fuera_de_juego": {
+     "precision": 0.9637681159420289,
+     "recall": 0.9300699300699301,
+     "f1": 0.9466192170818505,
+     "soporte": 143
+    },
+    "no_evaluable": {
+     "precision": 0.5580524344569289,
+     "recall": 0.7039370078740157,
+     "f1": 0.6225626740947076,
+     "soporte": 635
+    }
+   },
+   "matriz_confusion": [
+    [
+     3473,
+     4,
+     351
+    ],
+    [
+     7,
+     133,
+     3
+    ],
+    [
+     187,
+     1,
+     447
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 17.39036039947894,
+   "tiempo_prediccion_ms": 0.015036561007547281,
+   "tiempo_entrenamiento_s": 0.5302009999995789
+  }
+ },
+ "gb": {
+  "cromosoma": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "params": {
+   "n_estimators": 279,
+   "learning_rate": 0.023605645078046848,
+   "max_depth": 7,
+   "subsample": 0.7333333333333334
+  },
+  "mascara": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "aptitud": 0.8242334200216112,
+  "historia": [
+   {
+    "generacion": 0,
+    "mejor": 0.807180658123946,
+    "media": 0.7280472140691181,
+    "peor": 0.5450424078567186,
+    "tiempo_s": 110.38201029999982
+   },
+   {
+    "generacion": 1,
+    "mejor": 0.807180658123946,
+    "media": 0.7746270838044678,
+    "peor": 0.6738871603384445,
+    "tiempo_s": 283.38689729999896
+   },
+   {
+    "generacion": 2,
+    "mejor": 0.8110034222702333,
+    "media": 0.7878352460529248,
+    "peor": 0.7231955518612511,
+    "tiempo_s": 343.7560042999994
+   },
+   {
+    "generacion": 3,
+    "mejor": 0.8110034222702333,
+    "media": 0.8016640833104924,
+    "peor": 0.7841565821536381,
+    "tiempo_s": 388.2094326999995
+   },
+   {
+    "generacion": 4,
+    "mejor": 0.8115943407135845,
+    "media": 0.8027712806677986,
+    "peor": 0.7856259146457892,
+    "tiempo_s": 410.1053157999995
+   },
+   {
+    "generacion": 5,
+    "mejor": 0.8157495285333444,
+    "media": 0.806190842674791,
+    "peor": 0.7949326171715908,
+    "tiempo_s": 431.23503549999987
+   },
+   {
+    "generacion": 6,
+    "mejor": 0.8157495285333444,
+    "media": 0.8082543288686868,
+    "peor": 0.7957668768928773,
+    "tiempo_s": 455.15544690000024
+   },
+   {
+    "generacion": 7,
+    "mejor": 0.8157495285333444,
+    "media": 0.8073912297718248,
+    "peor": 0.764145358014915,
+    "tiempo_s": 470.0811287999986
+   },
+   {
+    "generacion": 8,
+    "mejor": 0.8157495285333444,
+    "media": 0.810212594247679,
+    "peor": 0.7723421495233358,
+    "tiempo_s": 481.7630802999993
+   },
+   {
+    "generacion": 9,
+    "mejor": 0.8196496277302,
+    "media": 0.8118658164048693,
+    "peor": 0.7861184225000025,
+    "tiempo_s": 495.6987303999995
+   },
+   {
+    "generacion": 10,
+    "mejor": 0.8233460806202717,
+    "media": 0.8145525336397095,
+    "peor": 0.8002195107721994,
+    "tiempo_s": 536.3198498000002
+   },
+   {
+    "generacion": 11,
+    "mejor": 0.8242334200216112,
+    "media": 0.8121577553358397,
+    "peor": 0.7700911234215739,
+    "tiempo_s": 610.9490530999992
+   },
+   {
+    "generacion": 12,
+    "mejor": 0.8242334200216112,
+    "media": 0.818897673776785,
+    "peor": 0.8085173757225108,
+    "tiempo_s": 654.7534251999987
+   }
+  ],
+  "evaluaciones": 133,
+  "tiempo_s": 654.7535025999987,
+  "metricas_validacion": {
+   "accuracy": 0.8562744246634825,
+   "f1_macro": 0.827710904176192,
+   "por_clase": {
+    "legal": {
+     "precision": 0.9541152853455692,
+     "recall": 0.8691222570532915,
+     "f1": 0.9096377306903622,
+     "soporte": 3828
+    },
+    "fuera_de_juego": {
+     "precision": 0.9726027397260274,
+     "recall": 0.993006993006993,
+     "f1": 0.9826989619377162,
+     "soporte": 143
+    },
+    "no_evaluable": {
+     "precision": 0.4881808838643371,
+     "recall": 0.7480314960629921,
+     "f1": 0.5907960199004975,
+     "soporte": 635
+    }
+   },
+   "matriz_confusion": [
+    [
+     3327,
+     3,
+     498
+    ],
+    [
+     1,
+     142,
+     0
+    ],
+    [
+     159,
+     1,
+     475
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 21.12462006079027,
+   "tiempo_prediccion_ms": 0.030176443769000666
+  },
+  "caracteristicas": [
+   "margen_def",
+   "margen_balon",
+   "s_atacante",
+   "n_def_visibles",
+   "n_def_delante",
+   "cobertura_delante",
+   "conf_balon",
+   "solap_atacante",
+   "conf_penultimo"
+  ],
+  "antes": {
+   "accuracy": 0.8371689101172384,
+   "f1_macro": 0.8050553643853936,
+   "por_clase": {
+    "legal": {
+     "precision": 0.9625524266027562,
+     "recall": 0.8393416927899686,
+     "f1": 0.8967345799609266,
+     "soporte": 3828
+    },
+    "fuera_de_juego": {
+     "precision": 0.9436619718309859,
+     "recall": 0.9370629370629371,
+     "f1": 0.9403508771929825,
+     "soporte": 143
+    },
+    "no_evaluable": {
+     "precision": 0.45204262877442275,
+     "recall": 0.8015748031496063,
+     "f1": 0.5780806360022714,
+     "soporte": 635
+    }
+   },
+   "matriz_confusion": [
+    [
+     3213,
+     7,
+     608
+    ],
+    [
+     0,
+     134,
+     9
+    ],
+    [
+     125,
+     1,
+     509
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 24.44637429439861,
+   "tiempo_prediccion_ms": 0.008741293964361012,
+   "tiempo_entrenamiento_s": 16.414280700000745
+  }
+ }
+}

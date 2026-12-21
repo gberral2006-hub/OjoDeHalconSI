@@ -1,0 +1,527 @@
+{
+ "n_ejemplos": 4451,
+ "n_imagenes": 1948,
+ "distribucion_real": {
+  "legal": 3730,
+  "no_evaluable": 574,
+  "fuera_de_juego": 147
+ },
+ "sistema": {
+  "accuracy_global": 0.8007189395641429,
+  "accuracy_decididas": 0.8467569493941554,
+  "porcentaje_dudoso": 5.4369804538306,
+  "porcentaje_no_evaluable": 24.03954167602786,
+  "metricas_decididas": {
+   "accuracy": 0.8467569493941554,
+   "f1_macro": 0.8328449218430457,
+   "por_clase": {
+    "legal": {
+     "precision": 0.978,
+     "recall": 0.835659356308744,
+     "f1": 0.9012440485332515,
+     "soporte": 3511
+    },
+    "fuera_de_juego": {
+     "precision": 0.9856115107913669,
+     "recall": 1.0,
+     "f1": 0.9927536231884058,
+     "soporte": 137
+    },
+    "no_evaluable": {
+     "precision": 0.46074766355140184,
+     "recall": 0.8787878787878788,
+     "f1": 0.6045370938074801,
+     "soporte": 561
+    }
+   },
+   "matriz_confusion": [
+    [
+     2934,
+     0,
+     577
+    ],
+    [
+     0,
+     137,
+     0
+    ],
+    [
+     66,
+     2,
+     493
+    ]
+   ],
+   "clases": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "porcentaje_no_evaluable": 25.421715371822284
+  },
+  "matriz_confusion_4": {
+   "filas_real": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable"
+   ],
+   "columnas_decision": [
+    "legal",
+    "fuera_de_juego",
+    "no_evaluable",
+    "dudoso"
+   ],
+   "valores": [
+    [
+     2934,
+     0,
+     577,
+     219
+    ],
+    [
+     0,
+     137,
+     0,
+     10
+    ],
+    [
+     66,
+     2,
+     493,
+     13
+    ]
+   ]
+  }
+ },
+ "solo_reglas": {
+  "accuracy": 0.8514940462817344,
+  "f1_macro": 0.8294171227240105,
+  "por_clase": {
+   "legal": {
+    "precision": 0.975239863819251,
+    "recall": 0.8447721179624665,
+    "f1": 0.9053296940094814,
+    "soporte": 3730
+   },
+   "fuera_de_juego": {
+    "precision": 0.9733333333333334,
+    "recall": 0.9931972789115646,
+    "f1": 0.9831649831649831,
+    "soporte": 147
+   },
+   "no_evaluable": {
+    "precision": 0.46074766355140184,
+    "recall": 0.8588850174216028,
+    "f1": 0.5997566909975669,
+    "soporte": 574
+   }
+  },
+  "matriz_confusion": [
+   [
+    3151,
+    2,
+    577
+   ],
+   [
+    1,
+    146,
+    0
+   ],
+   [
+    79,
+    2,
+    493
+   ]
+  ],
+  "clases": [
+   "legal",
+   "fuera_de_juego",
+   "no_evaluable"
+  ],
+  "porcentaje_no_evaluable": 24.03954167602786
+ },
+ "solo_clasificador": {
+  "accuracy": 0.8728375645922265,
+  "f1_macro": 0.8253543717651425,
+  "por_clase": {
+   "legal": {
+    "precision": 0.9599186755736276,
+    "recall": 0.886058981233244,
+    "f1": 0.9215112226404573,
+    "soporte": 3730
+   },
+   "fuera_de_juego": {
+    "precision": 0.9271523178807947,
+    "recall": 0.9523809523809523,
+    "f1": 0.9395973154362416,
+    "soporte": 147
+   },
+   "no_evaluable": {
+    "precision": 0.5134189031505251,
+    "recall": 0.7665505226480837,
+    "f1": 0.6149545772187281,
+    "soporte": 574
+   }
+  },
+  "matriz_confusion": [
+   [
+    3305,
+    8,
+    417
+   ],
+   [
+    7,
+    140,
+    0
+   ],
+   [
+    131,
+    3,
+    440
+   ]
+  ],
+  "clases": [
+   "legal",
+   "fuera_de_juego",
+   "no_evaluable"
+  ],
+  "porcentaje_no_evaluable": 19.25410020220175
+ },
+ "tiempo_percepcion_s": {
+  "media": 0.1985610625256544,
+  "mediana": 0.19511785000031523,
+  "max": 0.6954146999996738
+ },
+ "fiabilidad_media_por_clase_real": {
+  "legal": 65.08559514057474,
+  "fuera_de_juego": 78.27762573912271,
+  "no_evaluable": 9.309736376245274
+ },
+ "por_origen": {
+  "mineria": {
+   "n": 1145,
+   "distribucion_real": {
+    "legal": 1026,
+    "fuera_de_juego": 119
+   },
+   "accuracy_global": 0.5868995633187772,
+   "accuracy_decididas": 0.6713286713286714,
+   "porcentaje_dudoso": 12.5764192139738,
+   "metricas_reglas": {
+    "accuracy": 0.7117903930131004,
+    "f1_macro": 0.601392756306523,
+    "por_clase": {
+     "legal": {
+      "precision": 1.0,
+      "recall": 0.6783625730994152,
+      "f1": 0.8083623693379791,
+      "soporte": 1026
+     },
+     "fuera_de_juego": {
+      "precision": 0.9916666666666667,
+      "recall": 1.0,
+      "f1": 0.99581589958159,
+      "soporte": 119
+     },
+     "no_evaluable": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "soporte": 0
+     }
+    },
+    "matriz_confusion": [
+     [
+      696,
+      1,
+      329
+     ],
+     [
+      0,
+      119,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "clases": [
+     "legal",
+     "fuera_de_juego",
+     "no_evaluable"
+    ],
+    "porcentaje_no_evaluable": 28.733624454148472
+   },
+   "metricas_decididas": {
+    "accuracy": 0.6713286713286714,
+    "f1_macro": 0.5910866069377442,
+    "por_clase": {
+     "legal": {
+      "precision": 1.0,
+      "recall": 0.6303370786516854,
+      "f1": 0.7732598208132323,
+      "soporte": 890
+     },
+     "fuera_de_juego": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 111
+     },
+     "no_evaluable": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "soporte": 0
+     }
+    },
+    "matriz_confusion": [
+     [
+      561,
+      0,
+      329
+     ],
+     [
+      0,
+      111,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "clases": [
+     "legal",
+     "fuera_de_juego",
+     "no_evaluable"
+    ],
+    "porcentaje_no_evaluable": 32.86713286713287
+   }
+  },
+  "muestreo": {
+   "n": 3306,
+   "distribucion_real": {
+    "legal": 2704,
+    "no_evaluable": 574,
+    "fuera_de_juego": 28
+   },
+   "accuracy_global": 0.8747731397459165,
+   "accuracy_decididas": 0.9014962593516209,
+   "porcentaje_dudoso": 2.9643073200241985,
+   "metricas_reglas": {
+    "accuracy": 0.8998790078644888,
+    "f1_macro": 0.8726820415834989,
+    "por_clase": {
+     "legal": {
+      "precision": 0.9684418145956607,
+      "recall": 0.9079142011834319,
+      "f1": 0.9372017560603169,
+      "soporte": 2704
+     },
+     "fuera_de_juego": {
+      "precision": 0.9,
+      "recall": 0.9642857142857143,
+      "f1": 0.9310344827586207,
+      "soporte": 28
+     },
+     "no_evaluable": {
+      "precision": 0.6653171390013495,
+      "recall": 0.8588850174216028,
+      "f1": 0.749809885931559,
+      "soporte": 574
+     }
+    },
+    "matriz_confusion": [
+     [
+      2455,
+      1,
+      248
+     ],
+     [
+      1,
+      27,
+      0
+     ],
+     [
+      79,
+      2,
+      493
+     ]
+    ],
+    "clases": [
+     "legal",
+     "fuera_de_juego",
+     "no_evaluable"
+    ],
+    "porcentaje_no_evaluable": 22.413793103448278
+   },
+   "metricas_decididas": {
+    "accuracy": 0.9014962593516209,
+    "f1_macro": 0.8860680313228233,
+    "por_clase": {
+     "legal": {
+      "precision": 0.972939729397294,
+      "recall": 0.9053796260969096,
+      "f1": 0.9379446640316206,
+      "soporte": 2621
+     },
+     "fuera_de_juego": {
+      "precision": 0.9285714285714286,
+      "recall": 1.0,
+      "f1": 0.9629629629629629,
+      "soporte": 26
+     },
+     "no_evaluable": {
+      "precision": 0.6653171390013495,
+      "recall": 0.8787878787878788,
+      "f1": 0.7572964669738863,
+      "soporte": 561
+     }
+    },
+    "matriz_confusion": [
+     [
+      2373,
+      0,
+      248
+     ],
+     [
+      0,
+      26,
+      0
+     ],
+     [
+      66,
+      2,
+      493
+     ]
+    ],
+    "clases": [
+     "legal",
+     "fuera_de_juego",
+     "no_evaluable"
+    ],
+    "porcentaje_no_evaluable": 23.09850374064838
+   }
+  }
+ },
+ "por_margen": {
+  "<0.3 m": {
+   "n": 374,
+   "fiabilidad_media": 30.10932977937242,
+   "porcentaje_dudoso": 23.262032085561497,
+   "accuracy_decididas": 0.49825783972125437
+  },
+  "0.3-1 m": {
+   "n": 1032,
+   "fiabilidad_media": 46.32135676160508,
+   "porcentaje_dudoso": 8.430232558139535,
+   "accuracy_decididas": 0.6962962962962963
+  },
+  "1-3 m": {
+   "n": 596,
+   "fiabilidad_media": 50.42245086851097,
+   "porcentaje_dudoso": 2.348993288590604,
+   "accuracy_decididas": 0.8264604810996563
+  },
+  ">=3 m": {
+   "n": 2237,
+   "fiabilidad_media": 70.77508181430663,
+   "porcentaje_dudoso": 1.9669199821189094,
+   "accuracy_decididas": 0.960328317373461
+  }
+ },
+ "robustez": {
+  "original": {
+   "n": 228,
+   "fiabilidad_media": 64.2520852321708,
+   "calidad_media": 0.8735820974773065,
+   "porcentaje_dudoso": 5.701754385964912,
+   "accuracy_decididas": 0.827906976744186,
+   "distribucion": {
+    "legal": 174,
+    "no_evaluable": 37,
+    "dudoso": 13,
+    "fuera_de_juego": 4
+   }
+  },
+  "clara": {
+   "n": 180,
+   "fiabilidad_media": 69.56378448629583,
+   "calidad_media": 0.8745587077791624,
+   "porcentaje_dudoso": 2.7777777777777777,
+   "accuracy_decididas": 0.8628571428571429,
+   "distribucion": {
+    "legal": 147,
+    "no_evaluable": 24,
+    "fuera_de_juego": 4,
+    "dudoso": 5
+   }
+  },
+  "borrosa": {
+   "n": 228,
+   "fiabilidad_media": 60.17260403555275,
+   "calidad_media": 0.4524923084893108,
+   "porcentaje_dudoso": 15.350877192982457,
+   "accuracy_decididas": 0.8238341968911918,
+   "distribucion": {
+    "legal": 155,
+    "no_evaluable": 34,
+    "dudoso": 35,
+    "fuera_de_juego": 4
+   }
+  },
+  "baja_resolucion": {
+   "n": 228,
+   "fiabilidad_media": 60.150890465837044,
+   "calidad_media": 0.5142980676991435,
+   "porcentaje_dudoso": 10.964912280701753,
+   "accuracy_decididas": 0.8078817733990148,
+   "distribucion": {
+    "no_evaluable": 39,
+    "legal": 160,
+    "dudoso": 25,
+    "fuera_de_juego": 4
+   }
+  },
+  "ruido": {
+   "n": 228,
+   "fiabilidad_media": 65.67831595881623,
+   "calidad_media": 0.824197997926525,
+   "porcentaje_dudoso": 4.385964912280701,
+   "accuracy_decididas": 0.8348623853211009,
+   "distribucion": {
+    "legal": 178,
+    "no_evaluable": 36,
+    "fuera_de_juego": 4,
+    "dudoso": 10
+   }
+  },
+  "ocluida (solapamiento)": {
+   "n": 15,
+   "fiabilidad_media": 59.718748040463794,
+   "calidad_media": 0.8690397664919798,
+   "porcentaje_dudoso": 13.333333333333334,
+   "accuracy_decididas": 0.9230769230769231,
+   "distribucion": {
+    "legal": 12,
+    "dudoso": 2,
+    "no_evaluable": 1
+   }
+  },
+  "ajustada (<0.5 m)": {
+   "n": 33,
+   "fiabilidad_media": 37.3397880240829,
+   "calidad_media": 0.8703198280968769,
+   "porcentaje_dudoso": 18.181818181818183,
+   "accuracy_decididas": 0.5555555555555556,
+   "distribucion": {
+    "no_evaluable": 12,
+    "legal": 15,
+    "dudoso": 6
+   }
+  }
+ }
+}

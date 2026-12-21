@@ -1,0 +1,106 @@
+1948 imágenes de prueba
+  [25/1948] 13s
+  [50/1948] 26s
+  [75/1948] 37s
+  [100/1948] 48s
+  [125/1948] 60s
+  [150/1948] 70s
+  [175/1948] 82s
+  [200/1948] 93s
+  [225/1948] 104s
+  [250/1948] 115s
+  [275/1948] 126s
+  [300/1948] 137s
+  [325/1948] 148s
+  [350/1948] 160s
+  [375/1948] 169s
+  [400/1948] 180s
+  [425/1948] 190s
+  [450/1948] 200s
+  [475/1948] 211s
+  [500/1948] 221s
+  [525/1948] 231s
+  [550/1948] 240s
+  [575/1948] 250s
+  [600/1948] 261s
+  [625/1948] 271s
+  [650/1948] 281s
+  [675/1948] 291s
+  [700/1948] 302s
+  [725/1948] 312s
+  [750/1948] 322s
+  [775/1948] 331s
+  [800/1948] 342s
+  [825/1948] 352s
+  [850/1948] 364s
+  [875/1948] 375s
+  [900/1948] 386s
+  [925/1948] 397s
+  [950/1948] 407s
+  [975/1948] 417s
+  [1000/1948] 426s
+  [1025/1948] 437s
+  [1050/1948] 446s
+  [1075/1948] 455s
+  [1100/1948] 464s
+  [1125/1948] 474s
+  [1150/1948] 482s
+  [1175/1948] 492s
+  [1200/1948] 501s
+  [1225/1948] 510s
+  [1250/1948] 519s
+  [1275/1948] 529s
+  [1300/1948] 539s
+  [1325/1948] 550s
+  [1350/1948] 559s
+  [1375/1948] 569s
+  [1400/1948] 579s
+  [1425/1948] 589s
+  [1450/1948] 599s
+  [1475/1948] 610s
+  [1500/1948] 621s
+  [1525/1948] 634s
+  [1550/1948] 646s
+  [1575/1948] 658s
+  [1600/1948] 668s
+  [1625/1948] 681s
+  [1650/1948] 692s
+  [1675/1948] 702s
+  [1700/1948] 714s
+  [1725/1948] 729s
+  [1750/1948] 738s
+  [1775/1948] 748s
+  [1800/1948] 758s
+  [1825/1948] 768s
+  [1850/1948] 778s
+  [1875/1948] 789s
+  [1900/1948] 798s
+  [1925/1948] 808s
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\iruiz\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+{
+ "accuracy_global": 0.8007189395641429,
+ "accuracy_decididas": 0.8467569493941554,
+ "porcentaje_dudoso": 5.4369804538306,
+ "porcentaje_no_evaluable": 24.03954167602786
+}
+solo reglas acc: 0.8514940462817344 | solo clasificador acc: 0.8728375645922265
+  robustez original                 fiab=64.3 dudoso=5.7% n=228
+  robustez clara                    fiab=69.6 dudoso=2.8% n=180
+  robustez borrosa                  fiab=60.2 dudoso=15.4% n=228
+  robustez baja_resolucion          fiab=60.2 dudoso=11.0% n=228
+  robustez ruido                    fiab=65.7 dudoso=4.4% n=228
+  robustez ocluida (solapamiento)   fiab=59.7 dudoso=13.3% n=15
+  robustez ajustada (<0.5 m)        fiab=37.3 dudoso=18.2% n=33

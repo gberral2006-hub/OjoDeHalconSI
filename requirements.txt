@@ -1,0 +1,12 @@
+# Herramientas definidas en el diseño (apartado 9)
+numpy
+opencv-python          # o opencv-python-headless (sin ventanas)
+scikit-image
+matplotlib
+scikit-learn
+scikit-fuzzy
+jupyter
+nbformat
+# Descarga del dataset (SoccerNet, apartado 7)
+SoccerNet
+huggingface_hub

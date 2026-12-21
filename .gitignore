@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Raw SoccerNet download (~28 GB, re-download per README)
+data/
+
+# Generated dataset (images + annotations, regenerate with scripts/preparar_dataset.py)
+dataset/imagenes/
+dataset/anotaciones/
+
+# Trained model (>50 MB, regenerate by training)
+modelos/*.joblib
+
+# Packaged deliverables
+*.zip
+
+# Local tooling / editor / OS
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
